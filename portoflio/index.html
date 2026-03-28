@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Faisal Baeshen — Personal portfolio website showcasing projects, skills, and contact information." />
+  <title>Faisal | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">F<span class="accent">.</span></a>
+
+      <!-- Hamburger button (mobile) -->
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#fun-fact" class="nav-link">Fun Facts</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <!-- Theme Toggle Button -->
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO / ABOUT ME ========== -->
+  <header id="about" class="hero">
+    <!-- Large watermark text behind everything -->
+    <span class="hero-watermark" aria-hidden="true">فيصل باعشن</span>
+
+    <div class="hero-inner">
+      <!-- Left: Text content -->
+      <div class="hero-content">
+        <p class="greeting" id="greeting">Hello there!</p>
+        <h1 class="hero-title">I'm <span class="accent">Faisal Baeshen</span></h1>
+        <p class="hero-tagline">
+          <span class="cycle-text" id="cycle-text">Aspiring Web Developer</span>
+        </p>
+        <p class="hero-description">
+          I'm a King Fahd University of Petroleum and Minerals student passionate about building clean, user-friendly
+          web experiences. I enjoy turning ideas into reality through code and
+          learning new technologies.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Say Hello</a>
+          <a href="#projects" class="btn btn-outline">View My Work</a>
+        </div>
+      </div>
+
+      <!-- Right: Large image -->
+      <div class="hero-image-wrapper">
+        <img src="assets/WhatsApp Image 2026-02-14 at 9.59.59 PM (1).jpeg" alt="Faisal Baeshen" class="avatar-img" />
+      </div>
+    </div>
+
+    <!-- Vertical social icons (right side) -->
+    <div class="hero-social">
+      <a href="https://github.com/Faisal-M2" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.41 7.86 10.94.58.1.79-.25.79-.56
+          0-.27-.01-1.17-.02-2.13-3.2.7-3.87-1.38-3.87-1.38-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72
+          .08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26
+          .73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46
+          .11-3.05 0 0 .97-.31 3.18 1.19a10.93 10.93 0 0 1 5.8 0c2.2-1.5 3.17-1.19 3.17-1.19
+          .63 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36
+          .79 1.06.79 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.52 11.52 0 0 0 23.5
+          12C23.5 5.65 18.35.5 12 .5z" />
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/faisal-baeshen/" target="_blank" rel="noopener noreferrer"
+        aria-label="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24
+          5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.97 0-1.75-.79-1.75-1.76
+          s.78-1.76 1.75-1.76 1.75.79 1.75 1.76-.78 1.76-1.75 1.76zm13.5 11.27h-3v-5.6
+          c0-3.37-4-3.12-4 0v5.6h-3v-10h3v1.77c1.4-2.59 7-2.78 7 2.48v5.75z" />
+        </svg>
+      </a>
+      <a href="mailto:faisal@example.com" aria-label="Email">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+      </a>
+    </div>
+
+    <!-- Stats bar at bottom -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-number">3+</span>
+        <span class="stat-label">Projects Completed</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">5+</span>
+        <span class="stat-label">Technologies</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">2+</span>
+        <span class="stat-label">Years Learning</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">∞</span>
+        <span class="stat-label">Passion for Code</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== PROJECTS (with Filter & Search) ========== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">A few things I've been working on</p>
+
+      <!-- Search & Filter Controls -->
+      <div class="project-controls fade-in">
+        <div class="search-wrapper" id="search-wrapper">
+          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input type="text" id="project-search" class="search-input" placeholder="Search projects…"
+            aria-label="Search projects" />
+        </div>
+        <div class="filter-tags" id="filter-tags">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Next.js">Next.js</button>
+          <button class="filter-btn" data-filter="Flutter">Flutter</button>
+          <button class="filter-btn" data-filter="React">React</button>
+          <button class="filter-btn" data-filter="Python">Python</button>
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card fade-in" data-tags="Next.js,Tailwind,TypeScript">
+          <div class="card-image">
+            <img src="assets/Screenshot 2026-02-14 225613.png" alt="Volunteer Work unit web screenshot"
+              loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Volunteer Work Unit Web</h3>
+            <p class="card-text">
+              A streamlined web application designed to bridge the gap between enthusiastic volunteers and impactful
+              events. The platform simplifies the recruitment process by providing a centralized hub for event
+              discovery, role selection, and instant registration.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">Tailwind</span>
+              <span class="tag">TypeScript</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card fade-in" data-tags="Flutter,Dart,Firebase">
+          <div class="card-image">
+            <img src="assets/ChatGPT Image Feb 14, 2026, 11_46_25 PM.png" alt="Kashet App screenshot" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Kashet App</h3>
+            <p class="card-text">
+              Kashet is a mobile app that helps users discover, book, and manage camping trips in Saudi Arabia. It
+              offers reservable camping spots, essential services, interactive maps, and safety features to ensure a
+              convenient and secure outdoor experience.
+            </p>
+            <div class="card-tags">
+              <span class="tag">Flutter</span>
+              <span class="tag">Dart</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card fade-in" data-tags="React,JavaScript,CSS">
+          <div class="card-image">
+            <img src="assets/Adobe Express - file.png" alt="Task Manager screenshot" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Task Manager Dashboard</h3>
+            <p class="card-text">
+              A modern task management dashboard built with React. Features include drag-and-drop task reordering,
+              priority labels, progress tracking, and a responsive interface optimized for productivity.
+            </p>
+            <div class="card-tags">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Empty state message -->
+      <div class="empty-state" id="empty-state" style="display:none;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          <line x1="8" y1="11" x2="14" y2="11" />
+        </svg>
+        <p>No projects found matching your search.</p>
+        <button class="btn btn-outline" id="clear-search-btn">Clear Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">Technologies &amp; tools I work with</p>
+
+      <div class="skills-grid">
+        <div class="skill-badge fade-in">HTML5</div>
+        <div class="skill-badge fade-in">CSS3</div>
+        <div class="skill-badge fade-in">JavaScript</div>
+        <div class="skill-badge fade-in">Git &amp; GitHub</div>
+        <div class="skill-badge fade-in">Responsive Design</div>
+        <div class="skill-badge fade-in">React</div>
+        <div class="skill-badge fade-in">Node.js</div>
+        <div class="skill-badge fade-in">Python</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FUN FACT (API Section) ========== -->
+  <section id="fun-fact" class="section fun-fact-section">
+    <div class="container">
+      <h2 class="section-title">Fun Fact</h2>
+      <p class="section-subtitle">Learn something new today!</p>
+
+      <div class="fun-fact-card fade-in" id="fun-fact-card">
+        <div class="fun-fact-content" id="fun-fact-content">
+          <p class="fun-fact-loading" id="fun-fact-loading">
+            <span class="spinner"></span> Loading a fun fact…
+          </p>
+          <p class="fun-fact-text" id="fun-fact-text" style="display:none;"></p>
+          <p class="fun-fact-error" id="fun-fact-error" style="display:none;">
+            ⚠️ Couldn't load a fun fact right now. Please try again later.
+          </p>
+        </div>
+        <button class="btn btn-primary fun-fact-btn" id="new-fact-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10" />
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10" />
+          </svg>
+          New Fact
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Feel free to reach out!</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+          <span class="error-msg" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <span class="error-msg" id="email-error"></span>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message…" required></textarea>
+          <span class="error-msg" id="message-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submit-btn">
+          <span id="submit-text">Send Message</span>
+          <span id="submit-spinner" class="spinner" style="display:none;"></span>
+        </button>
+
+        <!-- Toast notification for success/error -->
+        <div class="toast" id="form-toast" role="alert" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Faisal. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://github.com/Faisal-M2" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.41 7.86 10.94.58.1.79-.25.79-.56
+            0-.27-.01-1.17-.02-2.13-3.2.7-3.87-1.38-3.87-1.38-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72
+            .08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26
+            .73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46
+            .11-3.05 0 0 .97-.31 3.18 1.19a10.93 10.93 0 0 1 5.8 0c2.2-1.5 3.17-1.19 3.17-1.19
+            .63 1.59.24 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36
+            .79 1.06.79 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.55A11.52 11.52 0 0 0 23.5
+            12C23.5 5.65 18.35.5 12 .5z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/faisal-baeshen/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24
+            5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.27c-.97 0-1.75-.79-1.75-1.76
+            s.78-1.76 1.75-1.76 1.75.79 1.75 1.76-.78 1.76-1.75 1.76zm13.5 11.27h-3v-5.6
+            c0-3.37-4-3.12-4 0v5.6h-3v-10h3v1.77c1.4-2.59 7-2.78 7 2.48v5.75z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+
+</html>
